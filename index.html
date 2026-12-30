@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f3ec">
+  <meta name="description" content="أثر طيب - موقع مجاني للأذكار اليومية، بلا إعلانات.">
+  <title>أثر طيب | أذكارك اليومية</title>
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f5f3ec;
+      color: #263c32;
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.9;
+    }
+    .container {
+      width: 90%;
+      max-width: 850px;
+      margin: auto;
+    }
+    nav {
+      padding: 22px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { font-size: 23px; font-weight: bold; }
+    .logo span { color: #b69a62; }
+    .free {
+      color: #64766b;
+      font-size: 12px;
+      border: 1px solid #dddcd2;
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+    header {
+      text-align: center;
+      padding: 55px 10px 40px;
+    }
+    header .star { color: #b69a62; font-size: 30px; }
+    h1 { font-size: 43px; margin: 5px 0; }
+    header p { color: #77847b; }
+    .ayah { color: #456b59; font-size: 20px; margin-top: 25px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      padding-bottom: 35px;
+    }
+    .card {
+      background: #fffefa;
+      padding: 23px;
+      border: 1px solid #e7e6dc;
+      border-radius: 18px;
+      text-decoration: none;
+      color: inherit;
+      transition: .2s;
+    }
+    .card:hover { transform: translateY(-3px); }
+    .icon { font-size: 27px; }
+    h2 { font-size: 19px; margin: 8px 0 2px; }
+    .card p { color: #78847c; font-size: 13px; margin: 0; }
+    .message {
+      background: #eeeee5;
+      padding: 18px;
+      border-radius: 15px;
+      color: #65746b;
+      font-size: 13px;
+      margin-bottom: 35px;
+    }
+    footer {
+      text-align: center;
+      color: #829087;
+      font-size: 12px;
+      padding: 20px;
+      border-top: 1px solid #e7e6dc;
+    }
+    @media(max-width:550px) {
+      .grid { grid-template-columns: 1fr; }
+      h1 { font-size: 35px; }
+      header { padding-top: 35px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <nav>
+      <div class="logo">أثر <span>طيب</span></div>
+      <div class="free">مجاني · بلا إعلانات</div>
+    </nav>
+
+    <header>
+      <div class="star">✦</div>
+      <h1>أثر طيب</h1>
+      <p>مساحة هادئة تذكّرك بذكر الله وتعينك على المحافظة على أذكارك كل يوم.</p>
+      <div class="ayah">
+        ﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾
+      </div>
+    </header>
+
+    <main>
+      <section class="grid">
+
+        <a class="card" href="#morning">
+          <div class="icon">☀️</div>
+          <h2>أذكار الصباح</h2>
+          <p>ابدأ يومك بذكر الله.</p>
+        </a>
+
+        <a class="card" href="#evening">
+          <div class="icon">🌙</div>
+          <h2>أذكار المساء</h2>
+          <p>اختم يومك بذكر الله.</p>
+        </a>
+
+        <a class="card" href="#sleep">
+          <div class="icon">🌌</div>
+          <h2>أذكار النوم</h2>
+          <p>أذكار ما قبل النوم.</p>
+        </a>
+
+        <a class="card" href="#prayer">
+          <div class="icon">🤲</div>
+          <h2>أذكار بعد الصلاة</h2>
+          <p>أذكار ما بعد الصلوات المفروضة.</p>
+        </a>
+
+      </section>
+
+      <div class="message">
+        نسعى لتقديم الأذكار بنصوصها الصحيحة مع توثيق مصادرها وأعدادها.
+        نسأل الله أن يجعل هذا العمل نافعًا وخالصًا لوجهه الكريم.
+      </div>
+    </main>
+
+    <footer>
+      أثر طيب · صدقة جارية بإذن الله
+      <br>
+      اللهم تقبّل هذا العمل واجعله نافعًا لعبادك.
+    </footer>
+
+  </div>
+</body>
+</html>
